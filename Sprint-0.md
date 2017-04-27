@@ -1,3 +1,0 @@
-# Sprint Planning
-
-# Sprint Review
