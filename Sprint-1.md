@@ -1,6 +1,8 @@
 # Sprint Planning
 
 # Sprint Review
+
+# Sprint Retrospective
 ### START:
 - Ser realista al comprometerse.
 - Asumir la responsabilidad.
