@@ -1,19 +1,39 @@
 # Planning
 ### Capacidad
-Dia Nº Jose Jorge Paolo Lucas     Total
-Sab 29  3    0     0     2          
-Dom 30  0    3     4     2          
-Lun 01  1    4     2     0          
-Mar 02  0    0     2     2          
-Mie 03  1    5     1     0          
-Jue 04  0    1     1     0          
-Vie 05  0    3     1     0          
-Sab 06  2    2     2     2          
-Dom 07  0    0     2     2          
-Lun 08  0    0     1     0          
-Mar 09  0    0     0     2          
-Mie 10  1    3     2     0          
-Jue 11  0    1     2     0          
-Vie 12  1    2     2     0          
-Total                               64
+    Dia Nº Jose Jorge Paolo Lucas     Total
+    Sab 29  3    0     0     2          5
+    Dom 30  0    2     4     2          8
+    Lun 01  1    4     2     0          7
+    Mar 02  0    0     2     2          2
+    Mie 03  1    5     1     0          7
+    Jue 04  0    1     1     0          2
+    Vie 05  0    3     1     0          4
+    Sab 06  2    2     2     2          8
+    Dom 07  0    0     2     2          4
+    Lun 08  0    0     1     0          1
+    Mar 09  0    0     0     2          2
+    Mie 10  1    3     2     0          6
+    Jue 11  0    1     2     0          3
+    Vie 12  1    2     2     0          5
+    Total   9    23    22    12         65
 
+### User Stories
+#### Registrar Hospedaje
+Yo como hospedador  
+quiero registrar mi hospedaje  
+para que me puedan buscar y realizar una reserva.  
+Criterios  
+Se deben registrar los datos del hospedador (nombre, mail y telefono) y direccion.  
+Tambien el numero de mascotas maximo por vez.  
+Es opcional cargar fotos (de 0 a 4)  
+Se debe poder eliminar el hospedaje recien cargado.  
+Se deben poder visualizar todos los hospedajes.  
+
+#### Reservar
+Yo como dueño de mascota  
+quiero reservar un hospedaje  
+para poder dejar mi mascota (se puede cambiar por "que me acepten la reserva")  
+Criterios  
+Se deben registrar las fechas de inicio y fin.  
+Se debe validar que el hospedaje esté disponible en esas fechas( solo 1 mascota por vez)  
+Se deben registrar los datos del dueño de la mascota (nombre, mail, telefono y dni)  
