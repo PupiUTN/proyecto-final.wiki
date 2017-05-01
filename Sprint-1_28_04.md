@@ -18,18 +18,18 @@
     Total   9    23    22    12         65
 
 ### User Stories
-#### Registrar Hospedaje
+#### Registrar Hospedaje                 3
 Yo como hospedador  
 quiero registrar mi hospedaje  
 para que me puedan buscar y realizar una reserva.  
-Criterios  
+Criterio
 Se deben registrar los datos del hospedador (nombre, mail y telefono) y direccion.  
 Tambien el numero de mascotas maximo por vez.  
 Es opcional cargar fotos (de 0 a 4)  
 Se debe poder eliminar el hospedaje recien cargado.  
 Se deben poder visualizar todos los hospedajes.  
 
-#### Reservar
+#### Reservar                 5                   
 Yo como dueño de mascota  
 quiero reservar un hospedaje  
 para poder dejar mi mascota (se puede cambiar por "que me acepten la reserva")  
