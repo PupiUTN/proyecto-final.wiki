@@ -37,3 +37,45 @@ Criterios
 Se deben registrar las fechas de inicio y fin.  
 Se debe validar que el hospedaje esté disponible en esas fechas( solo 1 mascota por vez)  
 Se deben registrar los datos del dueño de la mascota (nombre, mail, telefono y dni)  
+
+# Sprint Review (12/05/2017) - Product Owner
+Refactor.
+
+* Validar en todo , back end. Front, (Reglas de negocio, Criterio de aceptacion).
+* Hosting, pago, tamaño, legal. Averiguar bien.
+* Charlar más con el profe.
+* Hacer más proyecto y menos producto.
+* La historia vive hasta que termina el spritn no hasta que termina la 
+* AUTOMATIZAR. Unitario y funcional.
+  - Llamo a los métodos correctos?
+  + Da los valores correctos?
+  + Que reglas de negocio tengo que testear?
+* Reglas de negocio. El equipo no puede decidirlas sin preguntarle al producto owner.. la billetera del que pone plata.
+* Preparar muy bien la presentación.
+* Todos los criterios. Todos los puntos.
+
+# Sprint Retrospective (12/05/2017) - Equipo
+
+```diff
++ Continue :D
+* Entregamos algo si defectos graves
+* Hicimos algunas daily mettings
+* Todos trabajamos sobre la misma user story
+* Aprendimos mucha tecnologia
+* Buena planning, capacidad, estimaciones
+* Buena comuncacion
+* Dividimos bien las tareas de cada us
+```
+```diff
+- Stop :/
+* Empezamos tarde el sprint
+* Dividir tareas en iisue asi tenemos un buen grafico de burndown
+* Hablar con lucas
+* Bot daily meeting slack
+* No investigamos sobre testing
+* No preparamos la presentacion
+* No tenemos criterio de DONE bien definido
+* No definimos los roles
+```
+
+
