@@ -80,7 +80,9 @@ Refactor.
 
 # Burndown Chart Snapshot
 7 de 11 Story Points
+
 4 de 6 User Stories
+
 ![](https://image.ibb.co/hRtuGQ/screencapture_github_Pupi_UTN_Agiles_pulls_1495076568319.png)
 
 Estuve hablando con la gente de Zenhub y no tienen la forma de hacer que una vez cerrado el sprint y luego mover las issue al proximo sprint el grafico no se actualize. Asi que lo vamos a guaardar con foto hasta que lo actualizen.
