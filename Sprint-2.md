@@ -38,6 +38,10 @@ Se deben registrar las fechas de inicio y fin.
 Se debe validar que el hospedaje esté disponible en esas fechas( solo 1 mascota por vez)  
 Se deben registrar los datos del dueño de la mascota (nombre, mail, telefono y dni)  
 
+## Criterio de Done
+
+## Roles
+
 # Sprint Review (12/05/2017) - Product Owner
 Refactor.
 
@@ -78,6 +82,24 @@ Refactor.
 * No definimos los roles
 ```
 
+### Capacidad Real
+    Dia Nº Jose Jorge Paolo Lucas     Total
+    Sab 29  
+    Dom 30 
+    Lun 01  
+    Mar 02  
+    Mie 03  
+    Jue 04  
+    Vie 05  
+    Sab 06  
+    Dom 07  
+    Lun 08  
+    Mar 09  
+    Mie 10  
+    Jue 11  
+    Vie 12  
+    Total   
+
 # Burndown Chart Snapshot
 7 de 11 Story Points
 
@@ -89,3 +111,4 @@ Estuve hablando con la gente de Zenhub y no tienen la forma de hacer que una vez
 
 # Build
 [https://github.com/PupiUTN/Agiles/releases/tag/v0.0.2](https://github.com/PupiUTN/Agiles/releases/tag/v0.0.2)
+
