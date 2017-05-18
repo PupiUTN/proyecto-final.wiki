@@ -87,4 +87,5 @@ Refactor.
 
 Estuve hablando con la gente de Zenhub y no tienen la forma de hacer que una vez cerrado el sprint y luego mover las issue al proximo sprint el grafico no se actualize. Asi que lo vamos a guaardar con foto hasta que lo actualizen.
 
-
+# Build
+[https://github.com/PupiUTN/Agiles/releases/tag/v0.0.2](https://github.com/PupiUTN/Agiles/releases/tag/v0.0.2)
