@@ -84,21 +84,21 @@ Refactor.
 
 ### Capacidad Real
     Dia Nº Jose Jorge Paolo Lucas     Total
-    Sab 29  
-    Dom 30 
-    Lun 01  
-    Mar 02  
-    Mie 03  
-    Jue 04  
-    Vie 05  
-    Sab 06  
-    Dom 07  
-    Lun 08  
-    Mar 09  
-    Mie 10  
-    Jue 11  
-    Vie 12  
-    Total   
+    Sab 29            0
+    Dom 30            0
+    Lun 01            0
+    Mar 02            1
+    Mie 03            0
+    Jue 04            0
+    Vie 05            2
+    Sab 06            0
+    Dom 07            3
+    Lun 08            0
+    Mar 09            0
+    Mie 10            0
+    Jue 11            8
+    Vie 12            0
+    Total             14
 
 # Burndown Chart Snapshot
 7 de 11 Story Points
