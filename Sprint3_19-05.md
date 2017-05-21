@@ -36,6 +36,6 @@ Desplegado en Servidor
 Revisado por el PO  
 ## Roles
 Scrum Master: Jorge   
-Scrum Team Member: Jose y Paolo
+Scrum Team Member: Jose y Paolo  
 Product Owner: Juan Pablo
 
