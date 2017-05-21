@@ -29,13 +29,13 @@ Se debe poder ordenar por tamaño de perro y cantidad
 ### Refactor Host Imágenes
 No la copio porque es la del profe
 ## Criterio de DONE
-Testing unitario (al menos uno)
-Testing Funcional Documentado
-Código Revisado por pares
-Desplegado en Servidor
-Revisado por el PO
+Testing unitario (al menos uno)  
+Testing Funcional Documentado  
+Código Revisado por pares  
+Desplegado en Servidor  
+Revisado por el PO  
 ## Roles
-Scrum Master: Jorge 
+Scrum Master: Jorge   
 Scrum Team Member: Jose y Paolo
 Product Owner: Juan Pablo
 
