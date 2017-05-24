@@ -32,7 +32,7 @@
 ### DevOps
 
 * Integracion Continua: **Jenkins - Travis CI** webhook con GitHub sobre en branch production
-* Gestión de dependencias - Build : **Maven**[Slack](https://slack.com/)
+* Gestión de dependencias - Build : **Maven**
 * Servidor de apliaciones: **Tomcat 7 - Spring Boot**
 * Hosting: **OpenShift - Heoroku**
 
