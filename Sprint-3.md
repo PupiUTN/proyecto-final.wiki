@@ -1,4 +1,4 @@
-# Sprint Planning  
+# Sprint Planning  (19/05/2017)
 ## Capacidad
              José Jorge Paolo Lucas Total
       Sáb 20  2     1     1           3  
