@@ -16,7 +16,7 @@
 
 * JDK: **1.8**
 * Base de datos: **MySql 5.7** , Driver: [5.x](https://dev.mysql.com/doc/connector-j/6.0/en/connector-j-versions.html)
-* Framework de persitencia (JPA): **EclipseLink  - Hibernate**
+* Framework de persitencia (JPA): **EclipseLink  - Hibernate** http://www.objectdb.com/java/jpa/getting/started
 * Aquitecruta: MVC - REST
 * IDE: **Intelli J**
 
