@@ -37,7 +37,9 @@
 * Gestión de dependencias - Build : **Maven**
 * Servidor de apliaciones: **Tomcat 7 - Spring Boot**
 * Hosting: **OpenShift - Heoroku**
-* Sistema de control de veriones: *Git**
+* Sistema de control de veriones: **Git**
+* Hosting del proyecto: **Github**
+* Static Code Analysis 
 
 ### Testing
 * UNITARIO (MOCKS)
