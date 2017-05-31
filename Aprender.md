@@ -21,6 +21,7 @@
 * Framework de persitencia - ORM: **JPA = EclipseLink  = Hibernate** http://www.objectdb.com/java/jpa/getting/started
 * Aquitectura: **MVC - REST**
 * IDE: **Intelli J**
+* Convert Java object to / from JSON: **Jackson**
 
 ### Front End, [el camino](https://www.quora.com/When-does-it-make-sense-to-use-an-MVC-framework-for-JavaScript)
 
@@ -46,4 +47,9 @@
 * FUNCIONAL
 * INTEGRACION
 * JUnit
+
+
+![](https://k61.kn3.net/9/9/D/8/9/6/D3D.png)
+
+
 
