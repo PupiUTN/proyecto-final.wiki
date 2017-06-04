@@ -48,6 +48,7 @@ Product Owner: Juan Pablo
 * Mover al backlog Todo lo que no está cerrado.
 * Mandarle un mail pidiendo lo que el anoto en su notebook
 * Muy bien el proceso, unit test, Continues Integration, Continue Delivery.
+* Mensajes en el sistemas de errror y exito.
 
 # Sprint Retrospective (02/05/2017) - Equipo
 
@@ -63,10 +64,12 @@ Product Owner: Juan Pablo
 * Grafico Horas (Estimadas y Reales)
 * Tomar metricas
 * Preparar la demo
+* Mensajes en el sistemas de errror y exito.
 ``
 ```diff
 - Stop :(
 * Usar documento aislado para el testing
+* Mensajes en el sistemas de errror y exito.
 ```
 ![](https://k60.kn3.net/B/B/1/B/0/2/B72.png)
 
