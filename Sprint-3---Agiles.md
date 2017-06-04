@@ -39,3 +39,41 @@ Scrum Master: Jorge
 Scrum Team Member: Jose y Paolo  
 Product Owner: Juan Pablo
 
+# Sprint Review (02/06/2017) - Product Owner
+
+* Falta Tag
+* Test manuales, algunos fallaron
+* Las tareas no tienen horas
+* Usar un mismo documento para testing
+* Mover al backlog Todo lo que no está cerrado.
+* Mandarle un mail pidiendo lo que el anoto en su notebook
+* Muy bien el proceso, unit test, Continues Integration, Continue Delivery.
+
+# Sprint Retrospective (02/05/2017) - Equipo
+
+```diff
++ Continue :D 
+* Daily Slack
+``
+```diff
++ Start :/   
+* Testing Agiles
+* Reportar bugs con el label bug
+* Comapar con la retro anterior
+* Grafico Horas (Estimadas y Reales)
+* Tomar metricas
+* Preparar la demo
+``
+```diff
+- Stop :(
+* Usar documento aislado para el testing
+```
+![](https://k60.kn3.net/B/B/1/B/0/2/B72.png)
+
+# Burndownchart Snapshot![https://k60.kn3.net/A/B/C/2/8/B/E22.png](https://k60.kn3.net/A/B/C/2/8/B/E22.png)
+
+# Build - Tag - Baseline
+[https://github.com/PupiUTN/Agiles/releases/tag/v0.0.3](https://github.com/PupiUTN/Agiles/releases/tag/v0.0.3)
+ 
+
+
