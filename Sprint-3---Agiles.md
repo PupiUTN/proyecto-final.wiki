@@ -1,4 +1,6 @@
 # Sprint Planning  (19/05/2017)
+## Estimacion(Tecnicas y Medidas)
+## Metricas Y Control
 ## Capacidad
              José Jorge Paolo Lucas Total
       Sáb 20  2     1     1           3  
