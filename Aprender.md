@@ -1,6 +1,7 @@
 ### Proyecto, lo mas importante
  
-* Teoria De Meteogolias Agiles y Scrum
+* Teoria De Meteogolias Agiles y Scrum 
+ https://www.atlassian.com/agile y [http://www.allaboutagile.com/how-to-implement-scrum-in-10-easy-steps/](http://www.allaboutagile.com/how-to-implement-scrum-in-10-easy-steps/)
 * Buenas Practicas de gestion de proyecto
 * Documentacion agil
 * Colaboracion con el cliente
