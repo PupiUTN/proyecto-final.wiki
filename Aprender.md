@@ -31,6 +31,7 @@
 * Javascript, buenas practicas
 * JQuery 
 * AJAX
+* Principios de diseno, minimo: https://www.youtube.com/watch?v=a5KYlHNKQB8
 
 
 ### DevOps
