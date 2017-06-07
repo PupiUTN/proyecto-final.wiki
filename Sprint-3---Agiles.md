@@ -60,6 +60,7 @@ Product Owner: Juan Pablo
 ``
 ```diff
 + Start :/   
+* Cada punto de la retro debe tener un responsable
 * Testing Agiles
 * Reportar bugs con el label bug
 * Comapar con la retro anterior
