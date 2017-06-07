@@ -32,7 +32,7 @@
 * JQuery 
 * AJAX
 * Principios de diseno, minimo: https://www.youtube.com/watch?v=a5KYlHNKQB8
-* Material Desing: https://material.io/
+* Material Desing: https://material.io/guidelines/material-design/introduction.html#introduction-principles
 
 
 ### DevOps
