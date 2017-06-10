@@ -44,6 +44,7 @@ String gameTitle;
 
 
 5.____Constantes____
+
  El nombre de todas las constantes debe respetar la  convención "Upper case". En caso de existir mas de  una palabra, estas serán separadas por un guion bajo.
 Ejemplo:
 
@@ -51,6 +52,7 @@ final float PI = 3.14;
 final float WINDOW_SCALE = 2;
 
 6.____Idioma____
+
 Todos los nombres deberían escribirse en inglés.
 
 Ejemplo:
@@ -59,6 +61,7 @@ fileName; // NOT: filNavn
 
 
 7.____Branches____ 
+
 el nombre de la branch debe estar compuesta por /dev/#Nº(nùmero de issue)/(responsable)
 
 Ejemplo: 
