@@ -68,6 +68,16 @@ Ejemplo:
 
 /dev/#68/gabi
 
-8. OTROS
+
+8. ___Convenciones Nombres___
+
+Entidades: singular
+
+Controllers: plural
+
+FontEnd: todo plural
+
+
+9. OTROS
 Para mas referencias referirse a google drive
 
