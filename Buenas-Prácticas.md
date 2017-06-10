@@ -24,7 +24,7 @@ public interface Printeable
 
  
 3.____Métodos____            
-El nombre de los métodos deben ser vervos y respetar la convención "Camel case"    
+El nombre de los métodos deben ser verbos y respetar la convención "Camel case"    
 
 Ejemplo:  
       
