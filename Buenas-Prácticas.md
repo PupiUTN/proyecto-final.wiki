@@ -1,6 +1,7 @@
                                         Buenas Prácticas Generales 
 **********Elementos**********                                                                            
-1. ____Paquetes____               
+1. ____Paquetes____        
+       
 El prefijo del nombre de los paquetes debe respetar la convención "Lower case" y debe ser uno de los nombres de dominio de alto nivel (com, edu, gov, net)Los subsecuentes componentes del nombre del paquete varían de acuerdo a las convenciones de nombres internas de cada organización.
 
 Ejemplo:
@@ -11,6 +12,7 @@ package com.apple.quicktime.v2;
 
 
 2.____Clases e interfaces____
+
 Los nombres de las clases e interfaces deben ser sustantivos y respetar la convención "Pascal case".Evitar usar abreviaturas a no ser que la abreviatura sea mas conocida como URL o HTML
 
 Ejemplo:
