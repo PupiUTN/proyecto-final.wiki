@@ -1,4 +1,4 @@
-                                           ###    Buenas Prácticas Generales ### 
+                                        Buenas Prácticas Generales 
 **********Elementos**********                                                                            
 1. ____Paquetes____               
 El prefijo del nombre de los paquetes debe respetar la convención "Lower case" y debe ser uno de los nombres de dominio de alto nivel (com, edu, gov, net)Los subsecuentes componentes del nombre del paquete varían de acuerdo a las convenciones de nombres internas de cada organización.
