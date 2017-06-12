@@ -29,6 +29,7 @@
 * HTML 5
 * Framework CSS:  **Materialize CSS**
 * Javascript, buenas practicas
+* MVC, en javascript: https://alexatnet.com/model-view-controller-mvc-in-javascript/ 
 * JQuery 
 * AJAX
 * Principios de diseno, minimo: https://www.youtube.com/watch?v=a5KYlHNKQB8
