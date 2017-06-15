@@ -62,7 +62,7 @@ Product Owner: Juan Pablo
 + Start :/   
 * Cada punto de la retro debe tener un responsable
 * Testing Agiles
-* Reportar bugs con el label bug
+* Reportar bugs con el label bug y asociarlos a cada US
 * Comapar con la retro anterior
 * Grafico Horas (Estimadas y Reales)
 * Tomar metricas
