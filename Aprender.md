@@ -20,16 +20,16 @@
 * JDK: **1.8**
 * Base de datos: **MySql 5.7** , Driver: [5.x](https://dev.mysql.com/doc/connector-j/6.0/en/connector-j-versions.html)
 * Framework de persitencia - ORM: **JPA = EclipseLink  = Hibernate** http://www.objectdb.com/java/jpa/getting/started
-* Aquitectura: **MVC - REST**
-* IDE: **Intelli J**
+* Aquitectura: **MVC - REST** http://www.baeldung.com/rest-with-spring-series/
+* IDE: **Intelli J** https://www.jetbrains.com/idea/
 * Convert Java object to / from JSON: **Jackson**
 * Spring Framework: https://www.youtube.com/playlist?list=PLF6521742961719FC 
 
 ### Front End, [el camino](https://www.quora.com/When-does-it-make-sense-to-use-an-MVC-framework-for-JavaScript)
 
 * HTML 5
-* Framework CSS:  **Materialize CSS**
-* Javascript, buenas practicas
+* Framework CSS:  **Materialize CSS** http://materializecss.com/
+* Javascript, buenas practicas https://www.thinkful.com/learn/javascript-best-practices-1/
 * MVC, en javascript: https://alexatnet.com/model-view-controller-mvc-in-javascript/ 
 * JQuery 
 * AJAX
@@ -39,13 +39,13 @@
 
 ### DevOps
 
-* Integracion Continua: **Jenkins - Travis CI** webhook con GitHub sobre en branch production
-* Gestión de dependencias - Build : **Maven**
+* Integracion Continua: **Travis CI** webhook con GitHub. https://travis-ci.org/ 
+* Gestión de dependencias - Build : **Maven** https://maven.apache.org/
 * Servidor de apliaciones: **Tomcat 7 - Spring Boot**
-* Hosting: **OpenShift - Heoroku**
-* Sistema de control de veriones: **Git**
+* Hosting: **OpenShift - Heoroku** https://www.heroku.com/
+* Sistema de control de veriones: **Git** https://git-scm.com/
 * Hosting del proyecto: **Github**
-* Static Code Analysis 
+* Static Code Analysis: https://bettercodehub.com/
 
 ### Testing
 * UNITARIO (MOCKS)
