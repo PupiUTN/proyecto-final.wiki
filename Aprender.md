@@ -30,7 +30,9 @@
 * HTML 5
 * Framework CSS:  **Materialize CSS** http://materializecss.com/
 * Javascript, buenas practicas https://www.thinkful.com/learn/javascript-best-practices-1/
-* MVC, en javascript: https://alexatnet.com/model-view-controller-mvc-in-javascript/ 
+* MVC, en javascript: 
+https://alexatnet.com/model-view-controller-mvc-in-javascript/ 
+https://danmartensen.svbtle.com/how-to-write-mvc-without-a-framework 
 * JQuery 
 * AJAX
 * Principios de diseno, minimo: https://www.youtube.com/watch?v=a5KYlHNKQB8
