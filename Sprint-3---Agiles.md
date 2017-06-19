@@ -15,9 +15,9 @@
       Lun 29  0     1     1     0      2  
       Mar 30  0     0     0     2      0   
       Mie 31  4     3     3     0      10  
-      Jue 01  0     1     1           2  
-      Vie 02  1     0     1           2  
-      Total   15    19    18          52
+      Jue 01  0     1     1     2      2  
+      Vie 02  1     0     1     2      2  
+      Total   15    19    18     13     52
 
 ## User Stories  
 ### Buscar Cuidadores por Ubicación  5
