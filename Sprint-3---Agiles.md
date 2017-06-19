@@ -3,18 +3,18 @@
 ## Metricas Y Control
 ## Capacidad
              José Jorge Paolo Lucas Total
-      Sáb 20  2     1     1           3  
-      Dom 21  2     2     2           6  
-      Lun 22  0     1     1           2  
-      Mar 23  0     1     1           2  
-      Mie 24  3     3     2           8  
-      Jue 25  1     2     3           6  
-      Vie 26  1     0     1           2  
-      Sab 27  0     2     1           3  
-      Dom 28  1     2     0           3  
-      Lun 29  0     1     1           2  
-      Mar 30  0     0     0           0   
-      Mie 31  4     3     3           10  
+      Sáb 20  2     1     1     1      3  
+      Dom 21  2     2     2     0      6  
+      Lun 22  0     1     1     0     2  
+      Mar 23  0     1     1     1     2  
+      Mie 24  3     3     2     0     8  
+      Jue 25  1     2     3     2     6  
+      Vie 26  1     0     1     3     2  
+      Sab 27  0     2     1     0      3  
+      Dom 28  1     2     0     0      3  
+      Lun 29  0     1     1     0      2  
+      Mar 30  0     0     0     2      0   
+      Mie 31  4     3     3     0      10  
       Jue 01  0     1     1           2  
       Vie 02  1     0     1           2  
       Total   15    19    18          52
