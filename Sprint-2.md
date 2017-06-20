@@ -1,4 +1,4 @@
-# Planning
+# Planning (20/06/2017) - 1:30hs
 #### Capacidad
      Día Num  José Jorge Fede Efra Gabi Total  
      Mar 20    2    0     0    1     0    3   
