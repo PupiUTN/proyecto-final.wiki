@@ -1,4 +1,4 @@
-# Planning
+# Planning (Martes 20/06/2017)
 ### Capacidad
      Día Num  José Jorge Fede Efra Gabi Total  
      Mar 20    2    0     0    1     0    3   
@@ -65,14 +65,14 @@ SM: Jorge.
 Team: Resto.  
 
 ## Fecha
-20/06/2017
 
 ## Métricas
 Encuesta anónima  
 Aprendizaje  
 Desviación estándar de las horas estimadas  
+# Review
 
-# Retrospectiva
+# Retrospectiva (Lunes 03/07/2017)
 Que hicimos bien? :)
 - Sprint mucho más positivo en cuanto a la presentación, trabajos y feedback de los profes (4 votes) 
 - Más allá del poco tiempo disponible en el sprint logramos dar visibilidad a la profe (3 votes) 
