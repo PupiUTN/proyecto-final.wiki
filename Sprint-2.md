@@ -71,3 +71,31 @@ Team: Resto.
 Encuesta anónima  
 Aprendizaje  
 Desviación estándar de las horas estimadas  
+
+# Retrospectiva
+Que hicimos bien? :)
+- Sprint mucho más positivo en cuanto a la presentación, trabajos y feedback de los profes (4 votes) 
+- Más allá del poco tiempo disponible en el sprint logramos dar visibilidad a la profe (3 votes) 
+- Buena planning anterior con el Master Scrum Master Master Yorchi, estimamos bien las horas. Efra (1 votes) 
+- Daily con el bot. Jose (1 votes) 
+- Usamos una plantilla para la presentación. Hay que mejorar la estética de lo que vendemos. José (0 votes) 
+- Cambiamos las prioridades gracias a que preguntamos a la profe. Menos poster y más presentacion. Jose (0 votes) 
+- Entregamos software funcionando. José (0 votes) 
+
+Que podemos mejorar? :/
+- Se critica al codigo, no a la persona. No tomarselo personal (Gabi). Jose (6 votes) 
+- Ver y Usar mas Zenhub, nos ayuda a organizarnos. Jose (2 votes) 
+- Empezar a escribir tests para mejorar la calidad del producto (2 votes) 
+- Más salidas para aumentar la confianza. José (0 votes) 
+- Usar diagramas UML. José (0 votes) 
+
+Que tenemos que dejar de hacer? :(
+- Decidir y arrancar lo antes posible con un framework de Front-End, sino el código se va a volver inmanejable (2 votes) 
+- Programar tan fiero. Backend y front end. Jose (2 votes) 
+- Definir nosotros las prioridades. José (2 votes) 
+- Creernos los dueños del producto. José (0 votes) 
+
+Acciones
+- Tener una mejor comunicacion con la profe, y no una vez cada 15 dias - Scrum master del sprint trabajando (2 votes) 
+- Equilibrar cantidad con calidad - Scrum team (1 votes) 
+- Leer e investigar sobre frameworks y buenas prácticas para decidir lo mas temprano posible - Scrum Team (0 votes) 
