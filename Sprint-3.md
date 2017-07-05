@@ -1,4 +1,7 @@
-# Planning Sprint 3 (Martes 4/07/2017) -> Duración: 1 Semana
+# Planning Sprint 3 (Martes 4/07/2017)
+
+### Duración
+1 Semana
 ### Capacidad
      Día Num  José Jorge Fede Efra Gabi Total   
      Mie 5     2    2     2    6     2    12
