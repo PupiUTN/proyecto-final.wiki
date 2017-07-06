@@ -25,3 +25,4 @@ Gestión por Sprint (Sprint 1..n)
         * Promedio de correcciones por review ???
 
 4. Resultado de la Restrospectiva (proyecto)
+http://funretro.github.io/distributed/#dhusr9a
