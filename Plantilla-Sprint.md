@@ -11,9 +11,17 @@ Gestión por Sprint (Sprint 1..n)
    * Resultado de la Review
    * Seguimiento del Sprint (Daily Meeting)
    * Build o Tag/Release (https://github.com/PupiUTN/proyecto-final/releases)
-   * Métricas
+   * Métricas de proyecto
         * Burndownchart horas 
         * Burndownchart US 
         * Capacidad Real (bot slack) 
-        * Burndownchart horas 
+        * Burndownchart horas
+        * Velocidad
+        * Encuesta anónima
+        * Progreso por épica O feature 
+        * Burn Up chart
+   * Métricas de producto
+        * Cantidad de test automáticos por tipo o Coverage
+        * Promedio de correcciones por review ???
+
 4. Resultado de la Restrospectiva (proyecto)
