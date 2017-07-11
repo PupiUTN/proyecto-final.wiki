@@ -24,15 +24,10 @@ CA:
 - Refactor Registrar Perro: 5 [2]
 - Refactor Registrar Cuidador: 8 [1]
 - Refactor Registrar Vacuna: 5 [2]
-- Refactor Buscar Cuidador: 8
+- Refactor Buscar Cuidador: 8 []
 CA:  
 - Pull Requests Validados y Aprobados
 - Acordar que el código esta listo para escalar
-
-#### Buscar Template y Comprarlo: 10
-CA:  
-- Template Elegido por Todos 
-- Template Comprado y listo para ser utilizado
 
 #### Documentación Sprint 0: 3 [3]
 CA:  
@@ -54,11 +49,42 @@ CA:
 - Revisión por profe del informe de avance.
 - Revisión por otros dos del refactor.
 - Revisar bien lo propio.
-- Reportar horas reales
+- Reportar horas reales.
 
 ## Roles:
 SM: Fede.  
-Team: Resto.  
+Team: Resto.
+
+## Deprecated
+
+#### Buscar Template y Comprarlo: 10
+CA:  
+- Template Elegido por Todos 
+- Template Comprado y listo para ser utilizado
+
 
 ## Métricas
 Desviación estándar de las horas estimadas  
+
+# Review
+
+# Retrospectiva (Lunes 10/07/2017)
+
+Que hicimos bien? :)
+- Sprint más corto. Mejor control, me gustó. Fede (2 votes) 
+- Documentación rápida y enviada a la profe. Jorge (2 votes) 
+- Buen equilibrio entre Doc y Cod. Jose (0 votes) 
+- Mayor compromiso y responsabilidad. Jorge (0 votes) 
+- Dividir mejor el trabajo. Jorge (0 votes) 
+
+Que podemos mejorar? :/
+- Empezar con framework. de js Jorge (4 votes) 
+- Si nos comprometemos a poco y encima dejamos un buen sobrante de horas. Terminemos todas los tickets. Un poco mas de huevo. Jose (2 votes) 
+
+Que tenemos que dejar de hacer? :(
+- Refactor de todo, si esta y anda, genial. Jorge (3 votes) 
+
+Acciones
+- Enfocarse en un desarrollo de calidad, que no nos lleve a refactors constantes - Scrum Team (0 votes) 
+- Comprometerse un poco más - Scrum Team (0 votes) 
+- Leer e investigar sobre frameworks y buenas prácticas para decidir lo mas temprano posible - Scrum Team (0 votes) 
