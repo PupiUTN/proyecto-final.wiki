@@ -15,15 +15,15 @@
 
 
 ### User Stories
-#### Informe de Avance de Junio: 5  
+#### Informe de Avance de Junio: 5 [7]
 CA:  
 - Informe de Avance presentado
 - Informe de Avance aprobado por la profe 
 
-#### Refactor JS: 26
-- Refactor Registrar Perro: 5 
-- Refactor Registrar Cuidador: 8
-- Refactor Registrar Vacuna: 5
+#### Refactor JS: 26 
+- Refactor Registrar Perro: 5 [2]
+- Refactor Registrar Cuidador: 8 [1]
+- Refactor Registrar Vacuna: 5 [2]
 - Refactor Buscar Cuidador: 8
 CA:  
 - Pull Requests Validados y Aprobados
@@ -32,7 +32,22 @@ CA:
 #### Buscar Template y Comprarlo: 10
 CA:  
 - Template Elegido por Todos 
-- Template Comprado y listo para ser utilizado 
+- Template Comprado y listo para ser utilizado
+
+#### Documentación Sprint 0: 3 [3]
+CA:  
+- Documentación validada por todos
+- Documentación recibida y aprobada por la profe
+
+#### Documentación Sprint 1: 3 [1]
+CA:  
+- Documentación validada por todos
+- Documentación recibida y aprobada por la profe
+
+#### Documentación Sprint 2: 3 [1]
+CA:  
+- Documentación validada por todos
+- Documentación recibida y aprobada por la profe
 
 
 ## Criterio de Done
