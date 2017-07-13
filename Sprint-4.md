@@ -32,6 +32,9 @@
 
 -Mostrar cuidadores en mapa 8
 
+Pull Requests Validados y Aprobados
+
+Acordar que el código esta listo para escalar
 
 ## Criterio de Done
 - Revisión por pares  (dos personas) 
