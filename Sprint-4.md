@@ -16,7 +16,7 @@
 
 ### User Stories
 #### Buscar Plantilla y Comprarla: 2
-- Elegir Plantilla para el viernes 2
+-Elegir Plantilla para el viernes 2
 
 #### Buscar y Elegir Frame de js: 5  
 -investigar y exponer en 5 min ante el grupo documentar 4
@@ -32,9 +32,9 @@
 
 -Mostrar cuidadores en mapa 8
 
-Pull Requests Validados y Aprobados
+-Pull Requests Validados y Aprobados
 
-Acordar que el código esta listo para escalar
+-Acordar que el código esta listo para escalar
 
 ## Criterio de Done
 - Revisión por pares  (dos personas) 
