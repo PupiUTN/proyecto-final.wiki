@@ -15,7 +15,19 @@
 
 
 ### User Stories
-#### 
+#### Buscar Plantilla y Comprarla: 2
+- Elegir Plantilla para el viernes 2
+
+#### Buscar y Elegir Frame de js: 5  
+-investigar y exponer en 5 min ante el grupo documentar 4
+
+#### Buscar cuidadores por direccion: 5  
+-Refactor agregar ubicación a todos los cuidadores, ahora esta echo por localidad, no puntos en el mapa. Back end 1
+-Refactor en Alta de cuidador para que agregue la direccion por google maps. Frontend 2
+-Obtener coordenadas de dirección 3
+-Algoritmo en buscar en cuidad 3
+-Mostrar cuidadores en mapa 8
+
 
 ## Criterio de Done
 - Revisión por pares  (dos personas) 
@@ -29,10 +41,9 @@
 SM: GABI.  
 Team: Resto.
 
-## Deprecated
+## Métricas
+Desviación estándar de las horas estimadas  
 
-#### Buscar Template y Comprarlo: 10
-CA:  
-- Template Elegido por Todos 
-- Template Comprado y listo para ser utilizado
+# Review
 
+# Retrospectiva (Miercoles 19/07/2017)
