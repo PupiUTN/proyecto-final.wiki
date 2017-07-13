@@ -23,9 +23,13 @@
 
 #### Buscar cuidadores por direccion: 5  
 -Refactor agregar ubicación a todos los cuidadores, ahora esta echo por localidad, no puntos en el mapa. Back end 1
+
 -Refactor en Alta de cuidador para que agregue la direccion por google maps. Frontend 2
+
 -Obtener coordenadas de dirección 3
+
 -Algoritmo en buscar en cuidad 3
+
 -Mostrar cuidadores en mapa 8
 
 
