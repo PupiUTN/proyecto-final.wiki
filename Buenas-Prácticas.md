@@ -62,12 +62,12 @@ fileName; // NOT: filNavn
 
 7.____Branches____ 
 
-el nombre de la branch debe estar compuesta por /dev/#Nº(nùmero de issue)/(responsable)
+nombre#numero
 
 Ejemplo: 
+comprar-plantilla#171
 
-/dev/#68/gabi
-
+https://help.github.com/articles/closing-issues-using-keywords/ 
 
 8. ___Convenciones Nombres___
 
