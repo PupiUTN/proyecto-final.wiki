@@ -54,3 +54,14 @@ Desviación estándar de las horas estimadas
 # Review
 
 # Retrospectiva (Miercoles 19/07/2017)
+Que hicimos bien? :)
+ 
+
+Que podemos mejorar? :/
+
+
+Que tenemos que dejar de hacer? :(
+
+
+Acciones
+
