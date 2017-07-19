@@ -85,6 +85,8 @@ Plan de Accion
 
 
 -hacer la planning a conciencia de la capacidad de cada uno y donde estamos parados a nivel proyecto
+
 -Avisar ante una ausencia en una reunion o coordinar un horario comun entre todos
+
 -mas reuniones personales y menos skype
 
