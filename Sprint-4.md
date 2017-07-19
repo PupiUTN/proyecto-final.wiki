@@ -55,14 +55,28 @@ Desviación estándar de las horas estimadas
 
 # Retrospectiva (Miercoles 19/07/2017)
 http://funretro.github.io/distributed/#01366b8f-a0c1-43f6-8789-b55d731ff096
+
 Que hicimos bien? :)
- 
+ -Se tomó la decisión de usar Vue.js de forma unánime y ya lo estamos implementando
+
+-Elegir  Plantilla Front end 
+
+-Migrar a spring data
 
 Que podemos mejorar? :/
-
+-Ver mas seguido el board y el burndown chart
+-Mas sw funcionando 
+-Ante examenes no comprometerse con lo que no se puede
 
 Que tenemos que dejar de hacer? :(
+- Elegir Hacer y no hacerlo
+-Dejar Cosas en el board sin terminar 
+- Perder tiempo en otras cosas que no sea sw funcionando
+-Ante una falta en una reunion, avisar 
 
 
-Acciones
+Plan de Accion
+-hacer la planning a conciencia de la capacidad de cada uno y donde estamos parados a nivel proyecto
+-Avisar ante una ausencia en una reunion o coordinar un horario comun entre todos
+-mas reuniones personales y menos skype
 
