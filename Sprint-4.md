@@ -54,6 +54,7 @@ Desviación estándar de las horas estimadas
 # Review
 
 # Retrospectiva (Miercoles 19/07/2017)
+http://funretro.github.io/distributed/#01366b8f-a0c1-43f6-8789-b55d731ff096
 Que hicimos bien? :)
  
 
