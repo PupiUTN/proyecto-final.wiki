@@ -42,4 +42,18 @@
     ### Team: Fede, Gabi, Jose, Jorge.
 
 
-# Retro Sprint 5 (Sabado 19/08/2017)
+# Retro Sprint 5 (Sabado 22/08/2017)
+**Lo bueno**
+Paper listo
+Poster listo
+Muchas pilas, compromiso y avance
+Entregamos funcionalidades
+Aprendimos front end
+Sentimos la presión de la profe y nos ayudó a estar mas comprometidos
+
+**A mejorar**
+Juntarnos mas
+En al demo, preparar los datos (reales y muchos) y llegar tiempo (10 min antes)
+Usar vue.js componentes
+No posponer la panning
+
